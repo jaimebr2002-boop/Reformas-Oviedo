@@ -40,7 +40,7 @@ export default function Hero() {
   return (
     <section
       id="inicio"
-      className="relative h-screen min-h-[600px] flex items-center overflow-hidden"
+      className="relative min-h-[100svh] md:h-screen md:min-h-[600px] flex flex-col overflow-hidden"
     >
       {/* Background Image & Gradient */}
       <div className="absolute inset-0 z-0">
@@ -54,7 +54,7 @@ export default function Hero() {
         <div className="absolute inset-0 hero-gradient" />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 w-full pt-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 w-full flex-1 flex flex-col justify-center pt-32 pb-12 md:pt-20 md:pb-0">
         <div className="max-w-3xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -115,7 +115,7 @@ export default function Hero() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 1 }}
-        className="absolute bottom-0 left-0 right-0 border-t border-white/10 bg-corp-blue/30 backdrop-blur-sm"
+        className="relative md:absolute bottom-0 left-0 right-0 border-t border-white/10 bg-corp-blue/30 backdrop-blur-sm z-10 mt-auto md:mt-0"
       >
         <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-white/90 text-sm md:text-base font-medium flex items-center gap-3">

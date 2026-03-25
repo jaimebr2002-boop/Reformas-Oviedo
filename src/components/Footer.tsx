@@ -92,7 +92,7 @@ export default function Footer() {
               <li className="pt-2">
                 <a
                   href="mailto:reformasoviedo@reformasoviedo.com"
-                  className="hover:text-elec-blue transition-colors"
+                  className="hover:text-elec-blue transition-colors break-all"
                 >
                   reformasoviedo@reformasoviedo.com
                 </a>

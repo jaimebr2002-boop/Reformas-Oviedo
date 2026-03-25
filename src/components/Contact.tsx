@@ -62,7 +62,7 @@ export default function Contact() {
                 <Mail className="text-elec-blue shrink-0" />
                 <a
                   href="mailto:reformasoviedo@reformasoviedo.com"
-                  className="text-charcoal/80 hover:text-elec-blue transition-colors"
+                  className="text-charcoal/80 hover:text-elec-blue transition-colors break-all"
                 >
                   reformasoviedo@reformasoviedo.com
                 </a>
