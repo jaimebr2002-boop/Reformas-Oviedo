@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-bg-main: #fafaf8;
+  --color-corp-blue: #1b3a6b;
+  --color-elec-blue: #2563eb;
+  --color-charcoal: #1a1a2e;
+  --color-dark-blue: #0f2447;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-backface-visibility: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-main);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    135deg,
+    rgba(27, 58, 107, 0.92) 0%,
+    rgba(37, 99, 235, 0.75) 100%
+  );
+}
+
+.dark-gradient {
+  background: linear-gradient(180deg, #1b3a6b 0%, #0f2447 100%);
+}
+
+.btn-gradient {
+  background: linear-gradient(135deg, #2563eb, #1b3a6b);
+}
+
+.service-card-hover::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(37, 99, 235, 0.9) 0%,
+    rgba(37, 99, 235, 0) 100%
+  );
+  transition: height 0.3s ease-out;
+  z-index: 1;
+}
+
+.service-card-hover:hover::before {
+  height: 100%;
+}
+
+@keyframes pulse-scale {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-scale {
+  animation: pulse-scale 2s infinite;
+}
